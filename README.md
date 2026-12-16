@@ -184,3 +184,5 @@ See [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md) for deployment instructions acros
 - **Event**: TCC Hackathon (November 22–24, 2026)
 - **Organization**: JEE (formerly Venflow)
 - **Product**: JEE AEGIS
+
+  note this product was created at the first hackerthon notice
